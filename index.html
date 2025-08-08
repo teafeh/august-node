@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        /* border: 1px solid black; */
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        padding: 10px;
+    }
+    /* p{
+        border: 1px solid blue;
+        width: 50%;
+        margin:  10px auto;
+        padding: 20px;
+    } */
+    .profile-card{
+        border: 1px solid blue;
+        width: 250px;
+        height: 100%;
+        padding: 10px;
+        /* overflow: hidden; */
+    
+    }
+    .p-image{
+        width: 100%;
+        border-radius: 10px;
+    }
+    .name-info{
+        border: 1px solid red;
+        padding: 10px;
+        /* margin-bottom: 10px; */
+    }
+    .p-name{
+        font-weight: 700;
+    }
+    .p-job{
+        font-size: 15px;
+        font-weight: 300;
+    }
+    .p-hobbie{
+        padding: 10px;
+        border: 1px solid green;
+        display: flex;
+        gap: 6px;
+        margin-top: 10px;
+
+    }
+    .Hobbies-list{
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    @media (max-width:162px) {
+        .profile-card{
+            width: 100%;
+        }
+        .p-hobbie{
+            flex-wrap: wrap;
+        }
+    }
+</style>
+<body>
+    <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia officia assumenda ipsam amet reprehenderit, sapiente quisquam molestiae laudantium architecto quas? Molestias at dolor deserunt ipsa ea voluptatibus iusto qui reiciendis.</p> -->
+     <div class="profile-card">
+        <img class="p-image" src="./profile-img.jpeg" alt="this is a profile image">
+        <div class="name-info">
+            <p class="p-name">Ademide Adedeji <span class="p-job">(Font-end)</span></p>
+        </div>
+        <div class="p-hobbie">
+            <span>Hobbies:</span>
+            <ul class="Hobbies-list">
+                <li>Cooking</li>
+                <li>Music</li>
+                <li>Drawing</li>
+                <li>Gaming</li>
+                <li>Sleeping</li>
+            </ul>
+        </div>
+
+        
+     </div>
+    
+</body>
+</html>
