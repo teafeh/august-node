@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    padding: 10px 50px;
+}
+.nav-bar{
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+}
+.nav-bar-ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+}
+.hambuger-icon{
+    display: none;
+    
+}
+.bi{
+    font-size: 1.4rem;
+    display: none;
+}
+
+.nav-bar-ul-2{
+    list-style: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    
+    background-color: antiquewhite;
+   
+}
+
+#menuMobile{
+      position: absolute;
+     top: 10px;
+    right: 15px;
+    display: none;
+    padding-top: 20px;
+
+}
+@media (max-width: 770px) {
+    header{
+        padding: 10px 30px;
+    }
+    .nav-bar-ul{
+        gap: 1rem;
+    }
+}
+@media (max-width: 500px) {
+    header{
+        padding: 10px;
+    }
+    .hambuger-icon{
+        display: block;
+    }
+    .bi-list{
+        display: block;
+    }
+    .nav-bar-ul{
+        display: none;
+    }
+}

@@ -144,3 +144,23 @@
     }
 }
 
+@media (max-width: 768px) {
+    .speaker1, .speaker2 {
+        width: 50px;
+    }
+    .circle{
+        width: 15px;
+        height: 15px;
+    }
+    .circle-rol{
+        width: 5px;
+        height: 5px;
+    }
+}
+
+@media (max-width: 650px) {
+    .speaker1, .speaker2{
+        display: none;
+    }
+    
+}

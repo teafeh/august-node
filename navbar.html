@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./navbar.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div>
+                <h1>Adekem</h1>
+            </div>
+            <ul class="nav-bar-ul">
+                <li>Home</li>
+                <li>About</li>
+                <li>contact</li>
+                <li>Experince</li>
+                <li>Bookings</li>
+            </ul>
+            <div class="hambuger-icon">
+                <i class="bi bi-list" onclick="showMenu()"></i>
+                <i class="bi bi-x-lg" onclick="closeMenu()"></i>
+                
+            </div>
+            <div id="menuMobile" >
+                
+                <ul class="nav-bar-ul-2">
+                <li>Home</li>
+                <li>About</li>
+                <li>contact</li>
+                <li>Experince</li>
+                <li>Bookings</li>
+            </ul>
+            </div>
+        </nav>
+        
+
+    </header>
+    <main>
+        <p class="demo2">This is ademide in the Uk </p>
+        <p id="demo"></p>
+        <p ></p>
+
+        <input type="number" id="inp1">
+        <input type="number" name="" id="inp2">
+        <button onclick="addSum()">Add up</button>
+
+        <div>
+            <p id="ansDisplay"></p>
+        </div>
+        
+        <button onclick="printDoc()">print page</button>
+    </main>
+    
+
+</body>
+<script>
+    let mobileScreen = document.getElementById('menuMobile');
+     let hambuger = document.querySelector('.hambuger-icon');
+     let showList = document.querySelector('.bi-list')
+      let cancelNav = document.querySelector('.bi-x-lg');
+    function showMenu(){
+        mobileScreen.style.display = 'block';
+       
+        showList.style.display = 'none';
+        cancelNav.style.display = 'block';
+    
+        
+    }
+
+    function closeMenu(){
+        mobileScreen.style.display = 'none';
+       showList.style.display = 'block';
+        cancelNav.style.display = 'none';
+    }
+
+    // document.getElementById('demo').innerHTML =`<h2>Hello there, i am ademide</h2>`
+    // console.log('HELLO WORLD');
+    // // window.alert('login sucessfuly');
+    
+
+    // function printDoc(){
+    //     window.print();
+
+    // }
+
+    // function addSum(){
+
+    //     let firstNum = document.getElementById('inp1').value
+        // console.log(firstNum);
+        // let secondNum = document.getElementById('inp2').value
+        // console.log(secondNum);
+
+
+//         if(firstNum === ''){
+//             alert('please input number')
+//             return
+//         } 
+//         if(secondNum == ''){
+//             alert('please input number')
+//         }
+//         let sum = firstNum+secondNum
+//         console.log(sum);
+        
+//     }
+
+//     var x;
+//     let y;
+
+//     x = 7;
+//     y = 6;
+// // this is a comment 
+//     let z = x * y;
+//     console.log(z);
+    
+//     let v = (x + y) - z
+
+//     if(v === 0){
+//         console.log('answer is correct');
+//     }else{
+//         console.log('erorr');
+        
+//     }
+
+//     console.log(v);
+    
+    // const myName = ademide;
+
+    // console.log(myName);
+    
+
+    // let car = 'toyota';
+    // console.log(car);
+    // car = 'bmw'
+    // console.log(car);
+
+
+    // const name = 'teafeh'
+    // console.log(name);
+
+
+    // const displayUi = document.getElementById("ansDisplay");
+
+
+    // let firstName = 'ademide';
+    // let lastName = 'Adedeji';
+
+    // displayUi.innerHTML = firstName + ' ' + lastName
+
+    // firstName = 'lynch'
+
+    // displayUi.innerHTML = firstName + ' ' + lastName
+
+    // let demo = document.querySelector('demo2').style.color = 'red'
+    
+    
+</script>
+</html>
